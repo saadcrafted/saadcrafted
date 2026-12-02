@@ -11,5 +11,10 @@ workflows in Python, and I'm open to freelance work.
 ## Tech stack
 Python, pandas, matplotlib, Streamlit, Gemini API, ChromaDB, Google Sheets and Gmail APIs
 
+## Featured project
+**[AI Data Analyst](https://github.com/saadcrafted/ai-data-analyst)**: upload any CSV or Excel
+file and get a verified report with charts, insights and a data-health check. Code does the
+math, AI writes the insights, and every number is checked. 62 tests.
+
 ## Contact
 connect.mr.saad@gmail.com
