@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Saad Adnan
 
-<!--
-**saadcrafted/saadcrafted** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Automation Developer. I build data analysis tools, AI assistants and automation
+workflows in Python, and I'm open to freelance work.
 
-Here are some ideas to get you started:
+## What I work on
+- **AI assistants and agents:** tool-using assistants with voice and text modes
+- **Data analysis:** cleaning, profiling and turning raw data into clear reports
+- **Automation:** connecting email, spreadsheets and APIs into workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Python, pandas, matplotlib, Streamlit, Gemini API, ChromaDB, Google Sheets and Gmail APIs
+
+## Contact
+connect.mr.saad@gmail.com
